@@ -20,6 +20,7 @@
   <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" revision="lineage-24.0" remote="lineageos" />
   <project path="prebuilts/extract-tools" name="LineageOS/android_prebuilts_extract-tools" clone-depth="1" remote="lineageos" />
   <project path="system/ca-certificates" name="LineageOS/android_system_ca-certificates" groups="pdk" remote="lineageos" />
+  <project path="system/zygote" name="LineageOS/android_system_zygote" groups="pdk" revision="lineage-24.0" remote="lineageos" />
   <project path="tools/extract-utils" name="LineageOS/android_tools_extract-utils" remote="lineageos" />
   <project path="vendor/apn" name="LineageOS/android_vendor_apn" revision="main" remote="lineageos" />
   <!-- Legacy AOSP additions -->
