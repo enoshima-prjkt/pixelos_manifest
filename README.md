@@ -37,5 +37,17 @@ Start the compilation:
 m pixelos
 ```
 
+## Extras
+To add maintainer name, add this prop in product / system prop in your device tree
+```bash
+ro.custom.maintainer=Your Name
+```
+
+Fix anim for MTK Device 
+```bash
+PERF_ANIM_OVERRIDE := true
+```
+
+
 ## Submitting Patches
 Patches are always welcome! Feel free to submit your patches via [PixelOS Gerrit](https://review.pixelos.net/).
